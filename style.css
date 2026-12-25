@@ -1,10 +1,13 @@
-/* Change these to restyle the whole site */
+
 :root {
-    --bg: #fbfbf9;
-    --text: #1a1a1a;
-    --soft: #6a6a66;
-    --line: #e4e4df;
-    --width: 680px;
+    --bg: #101828;
+    --accent: #22c55e;
+    --heading: #ffffff;
+    --text: #d1d5dc;
+    --soft: #99a1af;
+    --line: #29344a;
+    --sans: "Archivo", system-ui, sans-serif;
+    --serif: "Source Serif 4", Georgia, serif;
 }
 
 * {
