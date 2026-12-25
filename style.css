@@ -1,3 +1,6 @@
+/* PT Serif for paragraphs, Inter for post headings and dates. Keep this at the top of the file. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
 /* Change these to restyle the whole site */
 :root {
     --bg: #101828;
@@ -7,7 +10,7 @@
     --soft: #99a1af;
     --line: #29344a;
     --sans: "Archivo", system-ui, sans-serif;
-    --serif: "Source Serif 4", Georgia, serif;
+    --serif: "PT Serif", Georgia, serif;
 }
 
 * {
@@ -195,38 +198,89 @@ footer {
     fill: currentColor;
 }
 
-/* A single post */
-.post .body {
-    margin-top: 28px;
+/* A single post: title on the left, date on the right */
+.post-head {
+    grid-column: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
 }
 
-.post .body>* {
+.post-head h1 {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.post-head .date {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 14px;
+}
+
+/* The text is a little narrower than the heading row */
+.post {
+    max-width: 545px;
+    font: 400 16px/1.75 var(--serif);
+}
+
+.post>* {
     margin: 0 0 20px;
 }
 
-.post .body h2 {
-    margin: 40px 0 12px;
+.post h2 {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 15px;
+    font-stretch: 100%;
+    margin: 30px 0 15px;
 }
 
-.post .body img {
+.post img {
     display: block;
     max-width: 100%;
     height: auto;
     border-radius: 6px;
 }
 
-.post .body blockquote {
+.post blockquote {
     padding-left: 18px;
     border-left: 3px solid var(--line);
     color: var(--soft);
 }
 
-.back {
-    margin-top: 48px;
+.post .back {
+    margin: 48px 0 0;
+}
+
+/* Short intro at top of page */
+.lead {
+    color: var(--soft);
+    font-size: 15px;
+    font-style: italic;
+    margin-bottom: 14px;
 }
 
 /* Phones: menu moves to the top */
 @media (max-width: 720px) {
+    .post-head {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    /* Slightly bigger on phones, where small text is harder to read */
+    .post-head h1 {
+        font-size: 19px;
+    }
+
+    .post {
+        max-width: none;
+        font-size: 18px;
+    }
+
+    .post h2 {
+        font-size: 17px;
+    }
+
     .page {
         display: block;
         padding: 28px 20px 64px;
