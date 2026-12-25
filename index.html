@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name</title>
+<meta name="description" content="Your Name: one line about what you do.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Change these to restyle the whole site */
+  :root {
+    --bg: #fbfbf9;
+    --text: #1a1a1a;
+    --soft: #6a6a66;
+    --line: #e4e4df;
+    --width: 680px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 18px/1.6 "Source Serif 4", Georgia, serif;
+  }
+  .page { max-width: var(--width); margin: 0 auto; padding: 48px 20px 80px; }
+  a { color: inherit; text-decoration-color: #b5b5ae; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: 32px; font-weight: 600; line-height: 1.2; margin-bottom: 10px; }
+  h2 { font-size: 24px; font-weight: 600; margin-bottom: 24px; }
+  h3 { font-size: 19px; font-weight: 600; line-height: 1.35; }
+
+  nav { display: flex; justify-content: flex-end; gap: 24px; margin-bottom: 56px; }
+  nav a { color: var(--soft); text-decoration: none; }
+  nav a:hover { color: var(--text); }
+
+  .intro { display: flex; gap: 28px; align-items: flex-start; }
+  .photo {
+    flex: 0 0 160px; height: 196px; border-radius: 4px; overflow: hidden;
+    background: #e6e6e0; color: var(--soft); font-size: 14px;
+  }
+  .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 16px; }
+
+  section { border-top: 1px solid var(--line); margin-top: 52px; padding-top: 48px; }
+  .item { margin-bottom: 32px; }
+  .item:last-child { margin-bottom: 0; }
+  .item p { color: var(--soft); }
+  .date { color: var(--soft); font-size: 15px; }
+
+  .project { display: flex; gap: 22px; }
+  .project .thumb { flex: 0 0 160px; height: 110px; }
+
+  @media (max-width: 560px) {
+    .intro, .project { flex-direction: column; }
+    .project .thumb { flex-basis: auto; width: 100%; height: 170px; }
+    .photo { flex-basis: auto; width: 160px; height: 196px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#writing">Writing</a>
+  </nav>
+
+  <header class="intro">
+    <!-- Put a photo named photo.jpg in the same folder as this file -->
+    <div class="photo"><img src="photo.jpg" alt="Your photo"></div>
+    <div>
+      <h1>Your Name</h1>
+      <p>I'm a [role] at <a href="https://example.com">[place]</a>, where I work on
+      [topic in plain words]. Outside of work I like [something], [something],
+      and [something].</p>
+      <!-- Delete any links you don't need -->
+      <div class="links">
+        <a href="https://github.com/yourname">GitHub</a>
+        <a href="https://scholar.google.com/">Scholar</a>
+        <a href="https://www.linkedin.com/in/yourname">LinkedIn</a>
+        <a href="cv.pdf">CV</a>
+        <a href="mailto:you@example.com">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="writing">
+    <h2>Writing</h2>
+    <!-- Copy this block for each post -->
+    <div class="item">
+      <div class="date">Month Year</div>
+      <h3><a href="#">Title of your post</a></h3>
+      <p>One line on what it's about.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <!-- Copy this block for each project. Put project1.jpg in the same folder. -->
+    <div class="item project">
+      <div class="photo thumb"><img src="project1.jpg" alt="Project image"></div>
+      <div>
+        <div class="date">Month Year · Venue</div>
+        <h3><a href="#">Title of your project or paper</a></h3>
+        <p>One or two sentences on what you did and why it matters.</p>
+        <p class="date">You, Coauthor One, Coauthor Two</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
